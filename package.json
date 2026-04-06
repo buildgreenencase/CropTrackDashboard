@@ -1,0 +1,54 @@
+{
+  "name": "croptrackdashboard",
+  "version": "1.0.0",
+  "description": "A comprehensive SMS-based delivery tracking system designed for agricultural logistics management. The application automatically processes SMS messages containing delivery information from farmers, parses the data, stores it in a database, and provides real-time analytics through an intuitive dashboard interface.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "ts-node server/src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "client:dev": "vite",
+    "client:build": "tsc && vite build",
+    "client:preview": "vite preview",
+    "db:push": "drizzle-kit push:pg",
+    "db:studio": "drizzle-kit studio"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smugun1/CropTrackDashboard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/smugun1/CropTrackDashboard/issues"
+  },
+  "homepage": "https://github.com/smugun1/CropTrackDashboard#readme",
+  "dependencies": {
+    "@types/express": "^5.0.3",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@types/react-router-dom": "^5.3.3",
+    "@vitejs/plugin-react": "^4.6.0",
+    "dotenv": "^17.0.1",
+    "drizzle-orm": "^0.44.2",
+    "express": "^5.1.0",
+    "pg": "^8.16.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^7.6.3",
+    "vite": "^7.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.12.2",
+    "autoprefixer": "^10.4.27",
+    "drizzle-kit": "^0.31.4",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
